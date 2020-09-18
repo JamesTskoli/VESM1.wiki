@@ -22,7 +22,15 @@ Allt var hannað og mælt í gegnum Tinkercad sem er síða með ókeypis in-bro
 
 Ég horfði á nokkur myndbönd á youtube til að gefa mig hugmyndir á hvernig skal mæla og hanna. 
 
-### Tengill
+### Tenglar
 [Tengill að hulstrinu á Tinkercad](https://www.tinkercad.com/things/fV4UxVKPhVW)
 
 [Niðurhölun á teikningu](https://github.com/JamesTskoli/VESM1/blob/master/Arduino%20JHB.stl)
+
+### Myndir
+![Hulstur](https://github.com/JamesTskoli/VESM1/blob/master/blorr%20gogo%201.png)
+
+![Lok](https://github.com/JamesTskoli/VESM1/blob/master/blorr%20gogo%202.png)
+
+
+Vantar að 3D prenta, mynd vantar og líklega aðrar breytingar. 
